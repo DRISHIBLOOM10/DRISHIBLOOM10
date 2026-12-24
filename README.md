@@ -1,16 +1,25 @@
-## Hi there 👋
+# 👋 Hi, I'm Alan "DRISHIBLOOM10" Marcelo
 
-<!--
-**DRISHIBLOOM10/DRISHIBLOOM10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Just someone with zero talent trying to learn **Python**, **C#**, and **C++**.  
+I have a degree in Business Administration, and I currently work as a technical support specialist at an internet service provider.
+<div align="center">
+<img
+src="./assets/banner.gif"
+width="240"
+alt="Banner"
+/>
+</div>
 
-Here are some ideas to get you started:
+<div align=center">
+<img
+src="https://github-readme-stats.vercel.app/api?username=DRISHIBLOOM10&show_icons=true&theme=tokyonight&hide_border=true"
+height="165"
+alt="Github Stats"
+/>
+<img
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=DRISHIBLOOM10&layout=compact&theme=tokyonight&hide_border=true"
+height="165"
+alt="Most Used Languages"
+/>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
